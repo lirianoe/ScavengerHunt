@@ -14,4 +14,4 @@ This app allows users to select a photo and display its location on a map.
 - Photos without location metadata will not display a location
 
 ## Video Walkthrough
-Add your video link here
+https://drive.google.com/file/d/1pNHpkjUiNxERBIgwuI51c34KDm7pdjic/view?usp=drive_link)
